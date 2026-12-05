@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / инструменты
+.idea/
+.ruff_cache/
+.qwen/

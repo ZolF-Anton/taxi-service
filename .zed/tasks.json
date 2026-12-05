@@ -1,0 +1,19 @@
+[
+	{
+		"label": "py: run current file [local]",
+		"command": "powershell",
+		"args": [
+			"-NoProfile",
+			"-ExecutionPolicy",
+			"Bypass",
+			"-File",
+			"$ZED_WORKTREE_ROOT/.zed/run_py.ps1",
+		],
+		"cwd": "$ZED_DIRNAME",
+		"env": { "PYTHONUTF8": "1" },
+		"save": "current",
+		"reveal": "always",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+	},
+]

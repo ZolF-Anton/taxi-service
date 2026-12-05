@@ -1,0 +1,105 @@
+{
+	"weathercodes": [
+		{
+			"code": 0,
+			"description_ru": "ясно",
+			"description_en": "clear sky"
+		},
+		{
+			"code": 1,
+			"description_ru": "преимущественно ясно",
+			"description_en": "mostly clear"
+		},
+		{
+			"code": 2,
+			"description_ru": "переменная облачность",
+			"description_en": "partly cloudy"
+		},
+		{
+			"code": 3,
+			"description_ru": "облачно",
+			"description_en": "overcast"
+		},
+		{
+			"code": 45,
+			"description_ru": "туман",
+			"description_en": "fog"
+		},
+		{
+			"code": 51,
+			"description_ru": "слабый дождь",
+			"description_en": "light rain"
+		},
+		{
+			"code": 53,
+			"description_ru": "умеренный дождь",
+			"description_en": "moderate rain"
+		},
+		{
+			"code": 55,
+			"description_ru": "сильный дождь",
+			"description_en": "heavy rain"
+		},
+		{
+			"code": 61,
+			"description_ru": "слабая морось",
+			"description_en": "light drizzle"
+		},
+		{
+			"code": 63,
+			"description_ru": "умеренная морось",
+			"description_en": "moderate drizzle"
+		},
+		{
+			"code": 65,
+			"description_ru": "сильная морось",
+			"description_en": "heavy drizzle"
+		},
+		{
+			"code": 71,
+			"description_ru": "слабый снег",
+			"description_en": "light snow"
+		},
+		{
+			"code": 73,
+			"description_ru": "умеренный снег",
+			"description_en": "moderate snow"
+		},
+		{
+			"code": 75,
+			"description_ru": "сильный снег",
+			"description_en": "heavy snow"
+		},
+		{
+			"code": 85,
+			"description_ru": "слабая метель",
+			"description_en": "light showers"
+		},
+		{
+			"code": 86,
+			"description_ru": "умеренные ливни",
+			"description_en": "moderate showers"
+		},
+		{
+			"code": 87,
+			"description_ru": "сильные ливни",
+			"description_en": "heavy showers"
+		},
+		{
+			"code": 95,
+			"description_ru": "гроза",
+			"description_en": "thunderstorm"
+		},
+		{
+			"code": 96,
+			"description_ru": "гроза с лёгким дождём",
+			"description_en": "thunderstorm with light rain"
+		},
+		{
+			"code": 99,
+			"description_ru": "гроза с сильным дождём",
+			"description_en": "thunderstorm with heavy rain"
+		}
+	],
+	"note": "Это не WMO-коды, а внутренняя кодировка Open-Meteo. Полный официальный список смотрите в документации сервиса."
+}
